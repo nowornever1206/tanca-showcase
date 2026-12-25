@@ -2,7 +2,7 @@
 
 A mobile web app (PWA) for attendance and leave on construction sites.
 
-This repository is an overview only. The source code is private.
+This repository is an overview. Source code: [nowornever1206/tanca-source](https://github.com/nowornever1206/tanca-source).
 
 ## Screenshots
 
